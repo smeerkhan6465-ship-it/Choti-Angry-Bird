@@ -1,0 +1,6 @@
+{
+  "name": "Friendship Storybook",
+  "description": "A Little Story About My Angry Bird 💙🐦 - A beautiful, premium, fully responsive Friendship Day website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
